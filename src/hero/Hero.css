@@ -1,0 +1,129 @@
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  color: white;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(233, 69, 96, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-text {
+  padding: 40px 20px;
+  animation: slideInLeft 0.8s ease-in-out;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 20px;
+  line-height: 1.2;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.text-accent {
+  color: #e94560;
+  background: linear-gradient(45deg, #e94560, #ff6b7a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #e0e0e0;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.btn-primary-custom {
+  padding: 12px 40px;
+  background-color: #e94560;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(233, 69, 96, 0.3);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-primary-custom:hover {
+  background-color: #d63447;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(233, 69, 96, 0.4);
+  color: white;
+}
+
+.btn-secondary-custom {
+  padding: 12px 40px;
+  background-color: transparent;
+  border: 2px solid #e94560;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #e94560;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-secondary-custom:hover {
+  background-color: #e94560;
+  color: white;
+  box-shadow: 0 8px 25px rgba(233, 69, 96, 0.3);
+}
+
+.hero-image {
+  position: relative;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: slideInRight 0.8s ease-in-out;
+}
+
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-decoration {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  opacity: 0.3;
+  animation: rotate 20s linear infinite;
+}
+
+@keyframes rotate {\n  from {\n    transform: rotate(0deg);\n  }\n  to {\n    transform: rotate(360deg);\n  }\n}\n\n/* Responsive */\n@media (max-width: 768px) {\n  .hero-section {\n    min-height: 500px;\n  }\n\n  .hero-title {\n    font-size: 2.2rem;\n  }\n\n  .hero-subtitle {\n    font-size: 1rem;\n  }\n\n  .hero-image {\n    height: 300px;\n    margin-top: 40px;\n  }\n\n  .floating-card {\n    width: 110px;\n    height: 110px;\n  }\n\n  .card-icon {\n    font-size: 2.2rem;\n  }\n\n  .btn-primary-custom,\n  .btn-secondary-custom {\n    padding: 10px 30px;\n    font-size: 0.95rem;\n  }\n\n  .hero-buttons {\n    flex-direction: column;\n  }\n\n  .hero-text {\n    padding: 20px;\n  }\n}\n\n@media (max-width: 480px) {\n  .hero-section {\n    min-height: 400px;\n  }\n\n  .hero-title {\n    font-size: 1.8rem;\n  }\n\n  .hero-subtitle {\n    font-size: 0.9rem;\n  }\n\n  .floating-card {\n    width: 90px;\n    height: 90px;\n  }\n\n  .card-icon {\n    font-size: 1.8rem;\n  }\n}\n"

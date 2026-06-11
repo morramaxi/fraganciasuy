@@ -1,0 +1,164 @@
+{
+  "perfumes": [
+    {
+      "name": "Lattafa Khamrah",
+      "description": "Perfume árabe dulce, especiado y ambarado, ideal para climas frescos.",
+      "price": 4200,
+      "stock": 12,
+      "category": "Árabes",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75805.jpg"
+    },
+    {
+      "name": "Lattafa Asad",
+      "description": "Fragancia árabe intensa, especiada y masculina, con gran duración.",
+      "price": 3900,
+      "stock": 10,
+      "category": "Árabes",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72821.jpg"
+    },
+    {
+      "name": "Afnan 9PM",
+      "description": "Perfume dulce, juvenil y potente, ideal para salidas nocturnas.",
+      "price": 4500,
+      "stock": 8,
+      "category": "Árabes",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65414.jpg"
+    },
+    {
+      "name": "Rasasi Hawas",
+      "description": "Fragancia fresca, acuática y frutal, muy versátil para uso diario.",
+      "price": 5200,
+      "stock": 7,
+      "category": "Árabes",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46890.jpg"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man",
+      "description": "Perfume cítrico, ahumado y elegante, conocido por su gran rendimiento.",
+      "price": 4900,
+      "stock": 9,
+      "category": "Árabes",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34696.jpg"
+    },
+    {
+      "name": "Al Haramain Amber Oud Gold Edition",
+      "description": "Fragancia dulce, frutal y lujosa, con salida tropical y fondo ambarado.",
+      "price": 6900,
+      "stock": 6,
+      "category": "Árabes",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51816.jpg"
+    },
+    {
+      "name": "Maison Alhambra The Tux",
+      "description": "Perfume elegante, especiado y refinado, ideal para ocasiones formales.",
+      "price": 4700,
+      "stock": 5,
+      "category": "Árabes",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78559.jpg"
+    },
+    {
+      "name": "Lattafa Yara",
+      "description": "Fragancia cremosa, dulce y femenina, con un perfil suave y moderno.",
+      "price": 3800,
+      "stock": 11,
+      "category": "Árabes",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76880.jpg"
+    },
+    {
+      "name": "Dior Sauvage",
+      "description": "Perfume diseñador fresco, especiado y muy versátil.",
+      "price": 9500,
+      "stock": 6,
+      "category": "Diseñador",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.31861.jpg"
+    },
+    {
+      "name": "Bleu de Chanel",
+      "description": "Fragancia elegante, fresca y amaderada, ideal para cualquier ocasión.",
+      "price": 11200,
+      "stock": 4,
+      "category": "Diseñador",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.9099.jpg"
+    },
+    {
+      "name": "Yves Saint Laurent Y EDP",
+      "description": "Perfume moderno, dulce, fresco y masculino con gran proyección.",
+      "price": 9800,
+      "stock": 7,
+      "category": "Diseñador",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50757.jpg"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio Profondo",
+      "description": "Fragancia acuática, fresca y elegante, perfecta para el día.",
+      "price": 10300,
+      "stock": 5,
+      "category": "Diseñador",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.59532.jpg"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir",
+      "description": "Perfume dulce, intenso y seductor, con notas cálidas y modernas.",
+      "price": 10800,
+      "stock": 6,
+      "category": "Diseñador",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81642.jpg"
+    },
+    {
+      "name": "Versace Eros",
+      "description": "Fragancia dulce, fresca y llamativa, ideal para noche y salidas.",
+      "price": 8900,
+      "stock": 9,
+      "category": "Diseñador",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16657.jpg"
+    },
+    {
+      "name": "Paco Rabanne Invictus",
+      "description": "Perfume fresco, dulce y deportivo, con perfil juvenil y energético.",
+      "price": 8600,
+      "stock": 8,
+      "category": "Diseñador",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18471.jpg"
+    },
+    {
+      "name": "Creed Aventus",
+      "description": "Fragancia nicho frutal, ahumada y elegante, reconocida por su carácter sofisticado.",
+      "price": 24500,
+      "stock": 3,
+      "category": "Nicho",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.9828.jpg"
+    },
+    {
+      "name": "Parfums de Marly Layton",
+      "description": "Perfume nicho dulce, especiado y refinado, con excelente rendimiento.",
+      "price": 21800,
+      "stock": 4,
+      "category": "Nicho",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.39314.jpg"
+    },
+    {
+      "name": "Xerjoff Naxos",
+      "description": "Fragancia nicho cálida, dulce y elegante, con notas de miel, tabaco y cítricos.",
+      "price": 23500,
+      "stock": 2,
+      "category": "Nicho",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30529.jpg"
+    },
+    {
+      "name": "Initio Oud for Greatness",
+      "description": "Perfume nicho intenso, especiado y amaderado, con presencia fuerte y lujosa.",
+      "price": 26000,
+      "stock": 3,
+      "category": "Nicho",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.53641.jpg"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540",
+      "description": "Fragancia nicho dulce, ambarada y sofisticada, muy reconocida por su aroma distintivo.",
+      "price": 28500,
+      "stock": 2,
+      "category": "Nicho",
+      "img": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33519.jpg"
+    }
+  ]
+}
