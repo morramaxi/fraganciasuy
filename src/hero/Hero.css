@@ -16,7 +16,11 @@
   right: -10%;
   width: 400px;
   height: 400px;
-  background: radial-gradient(circle, rgba(233, 69, 96, 0.15) 0%, transparent 70%);
+  background: radial-gradient(
+    circle,
+    rgba(233, 69, 96, 0.15) 0%,
+    transparent 70%
+  );
   border-radius: 50%;
   z-index: 1;
 }
@@ -126,4 +130,78 @@
   animation: rotate 20s linear infinite;
 }
 
-@keyframes rotate {\n  from {\n    transform: rotate(0deg);\n  }\n  to {\n    transform: rotate(360deg);\n  }\n}\n\n/* Responsive */\n@media (max-width: 768px) {\n  .hero-section {\n    min-height: 500px;\n  }\n\n  .hero-title {\n    font-size: 2.2rem;\n  }\n\n  .hero-subtitle {\n    font-size: 1rem;\n  }\n\n  .hero-image {\n    height: 300px;\n    margin-top: 40px;\n  }\n\n  .floating-card {\n    width: 110px;\n    height: 110px;\n  }\n\n  .card-icon {\n    font-size: 2.2rem;\n  }\n\n  .btn-primary-custom,\n  .btn-secondary-custom {\n    padding: 10px 30px;\n    font-size: 0.95rem;\n  }\n\n  .hero-buttons {\n    flex-direction: column;\n  }\n\n  .hero-text {\n    padding: 20px;\n  }\n}\n\n@media (max-width: 480px) {\n  .hero-section {\n    min-height: 400px;\n  }\n\n  .hero-title {\n    font-size: 1.8rem;\n  }\n\n  .hero-subtitle {\n    font-size: 0.9rem;\n  }\n\n  .floating-card {\n    width: 90px;\n    height: 90px;\n  }\n\n  .card-icon {\n    font-size: 1.8rem;\n  }\n}\n"
+/* Animación de rotación */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 500px;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .hero-image {
+    height: 300px;
+    margin-top: 40px;
+  }
+
+  .floating-card {
+    width: 110px;
+    height: 110px;
+  }
+
+  .card-icon {
+    font-size: 2.2rem;
+  }
+
+  .btn-primary-custom,
+  .btn-secondary-custom {
+    padding: 10px 30px;
+    font-size: 0.95rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-text {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    min-height: 400px;
+  }
+
+  .hero-title {
+    font-size: 1.8rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .floating-card {
+    width: 90px;
+    height: 90px;
+  }
+
+  .card-icon {
+    font-size: 1.8rem;
+  }
+}
