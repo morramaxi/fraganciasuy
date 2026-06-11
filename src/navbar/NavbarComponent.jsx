@@ -4,6 +4,7 @@ import { Nav } from "react-bootstrap";
 import { NavLink } from "react-router-dom";
 import React from "react";
 import CartWidget from "./CartWidget";
+import "./Navbar.css";
 
 const NavbarComponent = () => {
   const filters = [

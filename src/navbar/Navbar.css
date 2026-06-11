@@ -1,0 +1,74 @@
+/* Navbar Custom Styles */
+
+.navbar {
+  background-color: #1a1a2e !important;
+}
+
+/* Mobile Navbar - Collapse Menu */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background-color: #1a1a2e;
+    margin-top: 10px;
+    border-top: 1px solid rgba(233, 69, 96, 0.3);
+    padding: 15px 0;
+  }
+
+  .navbar-collapse.show {
+    background-color: #1a1a2e;
+  }
+
+  .nav-link-custom {
+    padding: 10px 15px !important;
+    text-align: center;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+  }
+
+  .nav-link-custom:hover {
+    background-color: rgba(233, 69, 96, 0.1);
+  }
+
+  .cart-widget {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+/* Desktop Navbar */
+@media (min-width: 992px) {
+  .nav-link-custom {
+    transition: all 0.3s ease;
+    position: relative;
+  }
+
+  .nav-link-custom:hover {
+    color: #e94560 !important;
+  }
+}
+
+/* Navbar Brand */
+.navbar-brand {
+  font-weight: bold !important;
+  font-size: 1.5rem !important;
+  color: #e94560 !important;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #ff6b7a !important;
+}
+
+/* Navbar Toggle (Hamburger) */
+.navbar-toggler {
+  border-color: rgba(233, 69, 96, 0.5) !important;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.25rem rgba(233, 69, 96, 0.25) !important;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23e94560' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
